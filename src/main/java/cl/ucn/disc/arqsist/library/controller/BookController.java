@@ -33,8 +33,25 @@ public final class BookController {
      * @param config The Javalin configuration.
      */
     public void register(JavalinConfig config) {
-        config.routes.get("/books", ctx -> ctx.json(service.listAll()));
+        config.routes.get("/books", ctx -> {
+            int page = intParam(ctx, "page", 1);
+            int size = intParam(ctx, "size", 20);
+            ctx.json(service.listPage(page, size));
+        });
         config.routes.get("/books/{id}", ctx -> ctx.json(service.findById(Integer.parseInt(ctx.pathParam("id")))));
         config.routes.post("/books", ctx -> ctx.json(service.create(ctx.bodyAsClass(Book.class))));
+    }
+
+    /**
+     * Reads an integer query parameter or returns its default when it is absent.
+     *
+     * @param ctx          the HTTP context
+     * @param name         the query parameter name
+     * @param defaultValue the value to use when the parameter is absent
+     * @return the parsed value or the default
+     */
+    private static int intParam(io.javalin.http.Context ctx, String name, int defaultValue) {
+        String value = ctx.queryParam(name);
+        return value == null ? defaultValue : Integer.parseInt(value);
     }
 }

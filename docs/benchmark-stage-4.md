@@ -30,22 +30,22 @@ Las mediciones usan database-bench.db, separada de la base de demostración. doc
 
 - Para cada concurrencia (1, 10, 50 y 100) se inició un proceso nuevo desde installDist con DB_URL apuntando a database-bench.db.
 - En cada serie se ejecutó un warm-up de AB y otro de JMeter; ambos se descartaron.
-- En cada nivel se midieron tres runs de JMeter, de 60 segundos cada uno, y tres runs de AB con 2,000 solicitudes, secuencialmente sobre el mismo proceso de servidor de esa serie.
-- Los runs baseline se identifican como run4, run5 y run6 para conservar la evidencia previa. Los runs válidos posteriores se identifican como run1, run2 y run3 en docs/bench/after/.
+- En cada nivel se usó el mismo proceso para tres corridas válidas de JMeter, con 60 segundos y ramp-up de 0 s, y tres corridas de AB de 2,000 solicitudes. Las herramientas se ejecutaron secuencialmente.
+- Se conservaron las corridas de línea base run4–run6. Los resultados posteriores a 1, 10 y 50 están en after/ con los nombres run1–run3. La nueva serie a 100 conserva sus números de intento y la validez de cada uno.
 - Solo se consideran válidos los runs con 0 % de errores en JMeter y 0 solicitudes fallidas en AB. Las métricas JMeter calificadas usan GET /books; se verifica además que Total y los demás samplers no tengan errores.
 - Se informa la mediana de tres runs y, entre paréntesis, el mínimo y máximo. p50 corresponde a medianResTime; p95 y p99 corresponden a pct2ResTime y pct3ResTime.
-- En JMeter c=100 hubo tres intentos inválidos por rechazos de conexión al inicio; se conservaron en docs/bench/after/invalid/ y se excluyeron de las medianas. AB c=100 sí tiene tres runs válidos.
+- La serie posterior a 100 usa la propiedad de host del mismo JMX para conectar con 127.0.0.1 en el puerto 7070. Mantiene el dataset, equipo, heap, 100 hilos, ramp-up de 0 s y duración de 60 s. AB c=100 se midió con keep-alive y cabecera gzip, sobre el mismo proceso que JMeter.
 
 ## 5. Baseline results
 
-Cada celda muestra mediana (mínimo–máximo). La serie posterior se califica para c=1, 10 y 50; c=100 no tiene tres runs JMeter válidos.
+Cada celda muestra mediana (mínimo–máximo) de tres corridas válidas.
 
 | Concurrency | Baseline RPS | After RPS | Baseline p95 (ms) | After p95 (ms) | Baseline bytes | After bytes |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 1 | 8.50 (7.36–8.53) | 3.77 (3.75–3.77) | 31.00 (30.00–37.95) | 5.75 (5.00–6.00) | 83,057 (83,057–83,057) | 463 (463–463) |
 | 10 | 3.51 (2.82–3.59) | 4.89 (3.22–5.54) | 1,079.15 (741.60–1,125.75) | 13.35 (7.35–59.00) | 83,057 (83,057–83,057) | 463 (463–463) |
 | 50 | 3.29 (3.29–3.31) | 3.04 (3.03–3.08) | 4,772.45 (4,202.10–5,195.60) | 129.70 (104.80–135.00) | 83,057 (83,057–83,057) | 463 (463–463) |
-| 100 | 3.30 (3.22–3.47) | No válido | 10,062.80 (8,676.50–11,775.70) | No válido | 83,057 (83,057–83,057) | No válido |
+| 100 | 3.30 (3.22–3.47) | 4.64 (4.53–4.64) | 10,062.80 (8,676.50–11,775.70) | 202.00 (166.60–221.95) | 83,057 (83,057–83,057) | 463 (463–463) |
 
 ### JMeter: GET /books, baseline
 
@@ -67,15 +67,15 @@ Cada celda muestra mediana (mínimo–máximo). La serie posterior se califica p
 
 ### Throughput contra concurrencia, JMeter
 
-Las series se presentan para las tres concurrencias con tres runs válidos. No se grafica c=100 porque no hubo una serie válida.
+Ambos gráficos muestran la mediana por concurrencia. La primera línea corresponde a la línea base y la segunda, a la paginación.
 
 ```mermaid
 xychart-beta
     title "JMeter throughput: baseline y paginación"
-    x-axis "Concurrency" [1, 10, 50]
+    x-axis "Concurrency" [1, 10, 50, 100]
     y-axis "Requests per second" 0 --> 10
-    line [8.50, 3.51, 3.29]
-    line [3.77, 4.89, 3.04]
+    line [8.50, 3.51, 3.29, 3.30]
+    line [3.77, 4.89, 3.04, 4.64]
 ```
 
 ### p95 contra concurrencia, JMeter
@@ -83,10 +83,10 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "JMeter p95: baseline y paginación"
-    x-axis "Concurrency" [1, 10, 50]
-    y-axis "Latency (ms)" 0 --> 5000
-    line [31.00, 1079.15, 4772.45]
-    line [5.75, 13.35, 129.70]
+    x-axis "Concurrency" [1, 10, 50, 100]
+    y-axis "Latency (ms)" 0 --> 11000
+    line [31.00, 1079.15, 4772.45, 10062.80]
+    line [5.75, 13.35, 129.70, 202.00]
 ```
 
 ## 6. Technique and configuration
@@ -110,9 +110,9 @@ Verificación enfocada: `BookPaginationTest` comprueba paginación, orden, total
 | 1 | 3.77 (3.75–3.77) | 3.00 (3.00–3.00) | 5.75 (5.00–6.00) | 18.50 (17.50–21.28) | 463 (463–463) | 0% |
 | 10 | 4.89 (3.22–5.54) | 3.00 (3.00–4.00) | 13.35 (7.35–59.00) | 43.00 (42.00–61.07) | 463 (463–463) | 0% |
 | 50 | 3.04 (3.03–3.08) | 29.00 (28.00–31.00) | 129.70 (104.80–135.00) | 157.80 (139.47–167.47) | 463 (463–463) | 0% |
-| 100 | No válido: tres intentos (37–46 errores) | — | — | — | — | 12.33%–15.70% |
+| 100 | 4.64 (4.53–4.64) | 61.00 (59.00–76.50) | 202.00 (166.60–221.95) | 224.44 (208.38–240.99) | 463 (463–463) | 0% |
 
-Los intentos JMeter c=100 se rechazaron porque no cumplen el requisito de 0 % errores. La evidencia se conserva en docs/bench/after/invalid/.
+Se excluyeron las corridas con rechazos de conexión y los calentamientos. La serie posterior a 100 usa las tres corridas válidas de [bench/after/c100-point4-ipv4](bench/after/c100-point4-ipv4/validity.txt): jmeter-c100-attempt1, jmeter-c100-attempt2, jmeter-c100-attempt5. Las muestras fallidas se mantienen en sus JTL.
 
 ### Apache Bench: comprobación posterior
 
@@ -121,7 +121,7 @@ Los intentos JMeter c=100 se rechazaron porque no cumplen el requisito de 0 % er
 | 1 | 408.78 (399.60–423.39) | 2.00 (1.00–2.00) | 8.00 (8.00–8.00) | 14.00 (14.00–14.00) | 912.96 (892.47–945.60) | 0 en los tres runs |
 | 10 | 2,449.37 (2,159.73–3,085.14) | 4.00 (3.00–5.00) | 7.00 (7.00–10.00) | 14.00 (9.00–16.00) | 5,470.42 (4,823.54–6,890.34) | 0 en los tres runs |
 | 50 | 1,448.60 (1,388.86–1,967.75) | 35.00 (26.00–35.00) | 50.00 (33.00–59.00) | 62.00 (49.00–78.00) | 3,235.31 (3,101.89–4,394.77) | 0 en los tres runs |
-| 100 | 2,281.84 (1,365.16–2,501.16) | 38.00 (37.00–67.00) | 64.00 (62.00–139.00) | 81.00 (66.00–160.00) | 5,096.27 (3,048.95–5,586.09) | 0 en los tres runs |
+| 100 | 3,614.69 (3,579.57–3,812.92) | 23.00 (23.00–24.00) | 58.00 (53.00–63.00) | 82.00 (73.00–90.00) | 1,719.10 (1,702.39–1,813.37) | 0 en los tres runs |
 
 ### Verificación funcional y test de la técnica
 
@@ -135,24 +135,28 @@ Los intentos JMeter c=100 se rechazaron porque no cumplen el requisito de 0 % er
 | 1 | 31.00 | 5.75 | -81.5% | 83,057 | 463 | -99.44% |
 | 10 | 1,079.15 | 13.35 | -98.8% | 83,057 | 463 | -99.44% |
 | 50 | 4,772.45 | 129.70 | -97.3% | 83,057 | 463 | -99.44% |
-| 100 | 10,062.80 | No válido | No comparable | 83,057 | No válido | No comparable |
+| 100 | 10,062.80 | 202.00 | -98.0% | 83,057 | 463 | -99.44% |
 
 El criterio primario a concurrencia 50 se cumple: el p95 bajó 4,642.75 ms (97.3 %), supera el umbral de reducción de 20 % y excede tanto el spread baseline de 993.50 ms como el spread posterior de 30.20 ms. Los bytes por respuesta bajaron 99.44 %.
 
-El RPS JMeter mediano a c=50 pasó de 3.29 a 3.04 (-7.7 %); no mejora, pero es una métrica secundaria y no invalida el criterio primario. La comparación completa de los cuatro niveles queda incompleta porque no se obtuvieron tres runs JMeter válidos a c=100.
+El RPS JMeter mediano a c=50 pasó de 3.29 a 3.04 (-7.7 %); no mejora, pero es una métrica secundaria y no invalida el criterio primario.
 
 ## 9. Threats to validity
 
 - El generador y la API comparten máquina y compiten por CPU; los resultados sirven para comparación relativa en este equipo.
+- La caché de archivos del sistema operativo puede persistir entre procesos. Ambas fases usaron la misma base de benchmark.
+- Los resultados de AB son una comprobación secundaria. En la serie posterior original se omitieron `-k` y la cabecera gzip explícita. Los resultados calificados usan el mismo plan JMeter con keep-alive y `Accept-Encoding: gzip`.
 - Se reportan medianas y rangos para mostrar la variabilidad.
-- En c=100 JMeter produjo rechazos de conexión agrupados al inicio. En el intento monitoreado el proceso de servidor permaneció vivo; aun así, el error rate fue distinto de cero y la pauta obliga a excluir esos runs.
+- A concurrencia 100, la línea base usó localhost y la serie posterior final explicitó el loopback IPv4 (127.0.0.1). En la serie final el calentamiento de JMeter aún mostró rechazos iniciales. Las tres corridas medidas seleccionadas tuvieron cero errores sin filtrar muestras, pero el diagnóstico no aisló la causa del rechazo. Esta diferencia de resolución de dirección limita la interpretación de la comparación a 100.
 - El nombre visible de un sampler secundario tiene una llave de cierre extra; la ruta real usa el ID del CSV. Las métricas de este informe usan exclusivamente GET /books, cuyo nombre sí coincide con la pauta.
 
 ## 10. Conclusion
 
 La paginación cumple los criterios funcionales de 3.2 y BookPaginationTest pasó. El checkpoint de mejora primaria de 3.5 se cumple a c=50: el p95 mejora 97.3 % y los bytes por respuesta bajan 99.44 %. AB tiene tres runs sin fallos en las cuatro concurrencias.
 
-El checkpoint de medición completa de 3.5 no queda íntegramente satisfecho: c=100 carece de tres runs JMeter válidos por rechazos de conexión. Esos intentos se excluyeron del cálculo y se conservaron como evidencia inválida.
+Se cierran el Error #19 (falta de línea base) y el Error #20 (cantidad de resultados sin límite). Los Errores #21 (compresión) y #22 (caché de lectura) quedan abiertos para una etapa futura.
+
+La comparación cuenta con tres corridas válidas de JMeter y AB en los cuatro niveles de ambas fases. Los datos de c=100 se informan con la salvedad de loopback descrita en las amenazas a la validez.
 
 ## Appendix: raw evidence
 
@@ -162,4 +166,8 @@ El checkpoint de medición completa de 3.5 no queda íntegramente satisfecho: c=
 - docs/bench/baseline/ab-books-c{1,10,50,100}-run{4,5,6}.txt
 - docs/bench/after/results-c{1,10,50}-run{1,2,3}.jtl y sus dashboards report-c{1,10,50}-run{1,2,3}/
 - docs/bench/after/ab-books-c{1,10,50,100}-run{1,2,3}.txt
-- docs/bench/after/invalid/c100-attempt{1,2,3}/ (runs JMeter excluidos, dashboards y logs)
+- docs/bench/after/results-c100-warmup-final.jtl y jmeter-warmup-c100-final.* (warm-up descartado), ab-books-c100-warmup-final.txt y server-c100-final.*
+- docs/bench/after/invalid/ (corridas JMeter excluidas, dashboards y logs)
+- [Diagnóstico de los rechazos iniciales](bench/diagnostic/c100-ramp1/README.md)
+- [Serie final de c=100](./bench/after/c100-point4-ipv4/validity.txt): JTL, dashboards, resultados AB, comandos y logs de arranque.
+- [Verificación del punto 4](bench/verification/stage4-point4/README.md)

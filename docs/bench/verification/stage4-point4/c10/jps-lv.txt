@@ -1,0 +1,2 @@
+22900 cl.ucn.disc.arqsist.library.App -Xms512m -Xmx512m
+4868 jdk.jcmd/sun.tools.jps.Jps -Dapplication.home=C:\Program Files\Microsoft\jdk-21.0.13.102-hotspot -Xms8m -Djdk.module.main=jdk.jcmd

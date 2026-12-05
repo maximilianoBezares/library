@@ -53,6 +53,14 @@ application {
     applicationDefaultJvmArgs = ['-Xms512m', '-Xmx512m']
 }
 
+tasks.named('startScripts') {
+    doLast {
+        // Keep the Windows command below cmd.exe's limit even in long project paths.
+        def classpath = java.util.regex.Matcher.quoteReplacement('set CLASSPATH=%APP_HOME%\\lib\\*')
+        windowsScript.text = windowsScript.text.replaceFirst(/(?m)^set CLASSPATH=[^\r\n]*/, classpath)
+    }
+}
+
 tasks.register('runClient', JavaExec) {
     group = 'application'
     description = 'Run the member gRPC client.'

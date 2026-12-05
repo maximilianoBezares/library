@@ -1,0 +1,65 @@
+
+C:\Users\mrcer\OneDrive\Desktop\8vo semestre\Arquitectura de Sistemas\library>setlocal EnableExtensions 
+
+C:\Users\mrcer\OneDrive\Desktop\8vo semestre\Arquitectura de Sistemas\library>set DIRNAME=C:\Users\mrcer\OneDrive\Desktop\8vo semestre\Arquitectura de Sistemas\library\build\install\library\bin\ 
+
+C:\Users\mrcer\OneDrive\Desktop\8vo semestre\Arquitectura de Sistemas\library>if "C:\Users\mrcer\OneDrive\Desktop\8vo semestre\Arquitectura de Sistemas\library\build\install\library\bin\" == "" set DIRNAME=. 
+
+C:\Users\mrcer\OneDrive\Desktop\8vo semestre\Arquitectura de Sistemas\library>set APP_BASE_NAME=library 
+
+C:\Users\mrcer\OneDrive\Desktop\8vo semestre\Arquitectura de Sistemas\library>set APP_HOME=C:\Users\mrcer\OneDrive\Desktop\8vo semestre\Arquitectura de Sistemas\library\build\install\library\bin\.. 
+
+C:\Users\mrcer\OneDrive\Desktop\8vo semestre\Arquitectura de Sistemas\library>for %i in ("C:\Users\mrcer\OneDrive\Desktop\8vo semestre\Arquitectura de Sistemas\library\build\install\library\bin\..") do set APP_HOME=%~fi 
+
+C:\Users\mrcer\OneDrive\Desktop\8vo semestre\Arquitectura de Sistemas\library>set APP_HOME=C:\Users\mrcer\OneDrive\Desktop\8vo semestre\Arquitectura de Sistemas\library\build\install\library 
+
+C:\Users\mrcer\OneDrive\Desktop\8vo semestre\Arquitectura de Sistemas\library>set DEFAULT_JVM_OPTS="-Xms512m" "-Xmx512m" 
+
+C:\Users\mrcer\OneDrive\Desktop\8vo semestre\Arquitectura de Sistemas\library>if defined JAVA_HOME goto findJavaFromJavaHome 
+
+C:\Users\mrcer\OneDrive\Desktop\8vo semestre\Arquitectura de Sistemas\library>set JAVA_HOME=C:\Program Files\Microsoft\jdk-21.0.13.102-hotspot 
+
+C:\Users\mrcer\OneDrive\Desktop\8vo semestre\Arquitectura de Sistemas\library>set JAVA_EXE=C:\Program Files\Microsoft\jdk-21.0.13.102-hotspot/bin/java.exe 
+
+C:\Users\mrcer\OneDrive\Desktop\8vo semestre\Arquitectura de Sistemas\library>if exist "C:\Program Files\Microsoft\jdk-21.0.13.102-hotspot/bin/java.exe" goto execute 
+
+C:\Users\mrcer\OneDrive\Desktop\8vo semestre\Arquitectura de Sistemas\library>set CLASSPATH=C:\Users\mrcer\OneDrive\Desktop\8vo semestre\Arquitectura de Sistemas\library\build\install\library\lib\* 
+
+C:\Users\mrcer\OneDrive\Desktop\8vo semestre\Arquitectura de Sistemas\library>endlocal   & "C:\Program Files\Microsoft\jdk-21.0.13.102-hotspot/bin/java.exe" "-Xms512m" "-Xmx512m"    -classpath "C:\Users\mrcer\OneDrive\Desktop\8vo semestre\Arquitectura de Sistemas\library\build\install\library\lib\*" cl.ucn.disc.arqsist.library.App    & call :exitWithErrorLevel 
+2026-12-04 21:57:23.864 [34mINFO [0;39m [36mcl.ucn.disc.arqsist.library.App[0;39m - creating the database
+2026-12-04 21:57:23.973 [34mINFO [0;39m [36mcom.j256.ormlite.table.TableUtils[0;39m - creating table 'books'
+2026-12-04 21:57:32.213 [34mINFO [0;39m [36mcom.j256.ormlite.table.TableUtils[0;39m - executed create table statement changed 0 rows: CREATE TABLE IF NOT EXISTS `books` (`id` INTEGER PRIMARY KEY AUTOINCREMENT , `title` VARCHAR NOT NULL , `author` VARCHAR NOT NULL , `isbn` VARCHAR NOT NULL , `totalCopies` INTEGER NOT NULL , `availableCopies` INTEGER NOT NULL ) 
+2026-12-04 21:57:32.215 [34mINFO [0;39m [36mcom.j256.ormlite.table.TableUtils[0;39m - creating table 'members'
+2026-12-04 21:57:32.215 [34mINFO [0;39m [36mcom.j256.ormlite.table.TableUtils[0;39m - executed create table statement changed 0 rows: CREATE TABLE IF NOT EXISTS `members` (`id` INTEGER PRIMARY KEY AUTOINCREMENT , `name` VARCHAR NOT NULL , `email` VARCHAR NOT NULL ) 
+2026-12-04 21:57:32.215 [34mINFO [0;39m [36mcom.j256.ormlite.table.TableUtils[0;39m - creating table 'loans'
+2026-12-04 21:57:32.218 [34mINFO [0;39m [36mcom.j256.ormlite.table.TableUtils[0;39m - executed create table statement changed 0 rows: CREATE TABLE IF NOT EXISTS `loans` (`id` INTEGER PRIMARY KEY AUTOINCREMENT , `member_id` INTEGER NOT NULL , `book_id` INTEGER NOT NULL , `loanDate` VARCHAR NOT NULL , `dueDate` VARCHAR NOT NULL , `returnDate` VARCHAR , `returned` BOOLEAN , `overdueFee` DOUBLE PRECISION ) 
+2026-12-04 21:57:32.218 [34mINFO [0;39m [36mcom.j256.ormlite.table.TableUtils[0;39m - creating table 'reservations'
+2026-12-04 21:57:32.218 [34mINFO [0;39m [36mcom.j256.ormlite.table.TableUtils[0;39m - executed create table statement changed 0 rows: CREATE TABLE IF NOT EXISTS `reservations` (`id` INTEGER PRIMARY KEY AUTOINCREMENT , `member_id` INTEGER NOT NULL , `book_id` INTEGER NOT NULL , `reservedAt` VARCHAR NOT NULL , `fulfilled` BOOLEAN ) 
+2026-12-04 21:57:32.218 [34mINFO [0;39m [36mcl.ucn.disc.arqsist.library.App[0;39m - seeding the database if empty
+2026-12-04 21:57:32.622 [34mINFO [0;39m [36mcl.ucn.disc.arqsist.library.App[0;39m - creating the DAOs
+2026-12-04 21:57:32.652 [34mINFO [0;39m [36mcl.ucn.disc.arqsist.library.App[0;39m - creating the services
+2026-12-04 21:57:32.652 [34mINFO [0;39m [36mcl.ucn.disc.arqsist.library.App[0;39m - starting the member gRPC server on 127.0.0.1:50051
+2026-12-04 21:57:33.001 [34mINFO [0;39m [36mcl.ucn.disc.arqsist.library.App[0;39m - creating the controllers
+2026-12-04 21:57:33.028 [34mINFO [0;39m [36mcl.ucn.disc.arqsist.library.App[0;39m - creating the web server
+2026-12-04 21:57:33.559 [34mINFO [0;39m [36mio.javalin.Javalin[0;39m - Static file handler added: StaticFileConfig(hostedPath=/, directory=/public, location=CLASSPATH, precompressMaxSize=-1, aliasCheck=null, headers={Cache-Control=max-age=0}, skipFileFunction=null, mimeTypes={}, roles=[]). File system location: '[jar:file:///C:/Users/mrcer/OneDrive/Desktop/8vo%20semestre/Arquitectura%20de%20Sistemas/library/build/install/library/lib/library-2.0.4.jar!/public/, jar:file:///C:/Users/mrcer/OneDrive/Desktop/8vo%20semestre/Arquitectura%20de%20Sistemas/library/build/install/library/lib/library-2.0.4.jar!/public/]'
+2026-12-04 21:57:33.649 [34mINFO [0;39m [36mcl.ucn.disc.arqsist.library.App[0;39m - starting the web server on port 7070
+2026-12-04 21:57:33.761 [34mINFO [0;39m [36mio.javalin.Javalin[0;39m - Starting Javalin ...
+2026-12-04 21:57:33.793 [34mINFO [0;39m [36morg.eclipse.jetty.server.Server[0;39m - jetty-12.1.12; built: 2026-08-03T22:37:55.389Z; git: 10dd3948f37767b84cc2c62358364f042e51dbbe; jvm 21.0.13.1+2-LTS
+2026-12-04 21:57:33.861 [34mINFO [0;39m [36mo.e.j.s.DefaultSessionIdManager[0;39m - Session workerName=node0
+2026-12-04 21:57:33.893 [34mINFO [0;39m [36mo.e.j.server.handler.ContextHandler[0;39m - Started oeje10s.ServletContextHandler@5fc930f0{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.SessionHandler@3701e6e4{STARTED}}
+2026-12-04 21:57:33.901 [34mINFO [0;39m [36mo.e.j.e.s.ServletContextHandler[0;39m - Started oeje10s.ServletContextHandler@5fc930f0{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.SessionHandler@3701e6e4{STARTED}}
+2026-12-04 21:57:33.917 [34mINFO [0;39m [36mo.e.jetty.server.AbstractConnector[0;39m - Started oejs.ServerConnector@468be356{HTTP/1.1, (http/1.1)}{0.0.0.0:7070}
+2026-12-04 21:57:33.919 [34mINFO [0;39m [36morg.eclipse.jetty.server.Server[0;39m - Started oejs.Server@5c9ac4cc{STARTING}[12.1.12,sto=0] @129ms
+2026-12-04 21:57:33.920 [34mINFO [0;39m [36mio.javalin.Javalin[0;39m - 
+       __                  ___          _____
+      / /___ __   ______ _/ (_)___     /__  /
+ __  / / __ `/ | / / __ `/ / / __ \      / /
+/ /_/ / /_/ /| |/ / /_/ / / / / / /     / /
+\____/\__,_/ |___/\__,_/_/_/_/ /_/     /_/
+
+       https://javalin.io/documentation
+
+2026-12-04 21:57:33.920 [34mINFO [0;39m [36mio.javalin.Javalin[0;39m - Javalin started in 244ms \o/
+2026-12-04 21:57:33.926 [34mINFO [0;39m [36mio.javalin.Javalin[0;39m - Listening on http://localhost:7070/
+2026-12-04 21:57:33.938 [34mINFO [0;39m [36mio.javalin.Javalin[0;39m - You are running Javalin 7.2.3 (released August 11, 2026).
+2026-12-04 21:57:33.938 [34mINFO [0;39m [36mcl.ucn.disc.arqsist.library.App[0;39m - the web server is ready

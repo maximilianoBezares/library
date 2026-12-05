@@ -1,0 +1,1 @@
+﻿diagnostic-c100 all=400 errors=0 books=100 bookErrors=0 

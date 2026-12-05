@@ -1,0 +1,8 @@
+
+Algorithm Hash                                                             Path                                        
+--------- ----                                                             ----                                        
+SHA256    A24288CA713FB26CF2CDE9F6DE1F5D4E61896FF2C20FCA66EF610CD75B6A5F3E C:\Users\mrcer\OneDrive\Desktop\8vo semes...
+SHA256    08AFB58208E603BEE91801CF22BBD827D19E4F357EF12AE1ADDE0086D2E12808 C:\Users\mrcer\OneDrive\Desktop\8vo semes...
+
+
+

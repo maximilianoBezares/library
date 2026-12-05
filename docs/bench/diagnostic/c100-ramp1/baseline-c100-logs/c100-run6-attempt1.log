@@ -1,0 +1,436 @@
+2026-12-03 14:09:52,885 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-12-03 14:09:54,557 INFO o.a.j.JMeter: Loading user properties from: C:\JMeter\bin\user.properties
+2026-12-03 14:09:54,558 INFO o.a.j.JMeter: Loading system properties from: C:\JMeter\bin\system.properties
+2026-12-03 14:09:54,558 INFO o.a.j.JMeter: Setting JMeter property: threads=100
+2026-12-03 14:09:54,558 INFO o.a.j.JMeter: Setting JMeter property: ramp=0
+2026-12-03 14:09:54,558 INFO o.a.j.JMeter: Setting JMeter property: duration=60
+2026-12-03 14:09:54,560 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-12-03 14:09:54,560 INFO o.a.j.JMeter: Version 5.6.3
+2026-12-03 14:09:54,560 INFO o.a.j.JMeter: java.version=21.0.13.1
+2026-12-03 14:09:54,560 INFO o.a.j.JMeter: java.vm.name=OpenJDK 64-Bit Server VM
+2026-12-03 14:09:54,560 INFO o.a.j.JMeter: os.name=Windows 11
+2026-12-03 14:09:54,560 INFO o.a.j.JMeter: os.arch=amd64
+2026-12-03 14:09:54,560 INFO o.a.j.JMeter: os.version=10.0
+2026-12-03 14:09:54,560 INFO o.a.j.JMeter: file.encoding=UTF-8
+2026-12-03 14:09:54,560 INFO o.a.j.JMeter: java.awt.headless=true
+2026-12-03 14:09:54,560 INFO o.a.j.JMeter: Max memory     =1073741824
+2026-12-03 14:09:54,560 INFO o.a.j.JMeter: Available Processors =12
+2026-12-03 14:09:54,575 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-12-03 14:09:54,575 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-12-03 14:09:54,575 INFO o.a.j.JMeter: JMeterHome=C:\JMeter
+2026-12-03 14:09:54,575 INFO o.a.j.JMeter: user.dir  =C:\Users\mrcer\OneDrive\Desktop\8vo semestre\Arquitectura de Sistemas\library
+2026-12-03 14:09:54,575 INFO o.a.j.JMeter: PWD       =C:\Users\mrcer\OneDrive\Desktop\8vo semestre\Arquitectura de Sistemas\library
+2026-12-03 14:09:54,577 INFO o.a.j.JMeter: IP: 10.173.61.110 Name: LAPTOP-C6P6GTP7 FullName: LAPTOP-C6P6GTP7
+2026-12-03 14:09:54,585 INFO o.a.j.JMeter: Setting property 'jmeter.reportgenerator.outputdir' to:'C:\Users\mrcer\AppData\Local\Temp\library-stage4-base-4ca9d02a\c100-run6-attempt1-report'
+2026-12-03 14:09:54,585 INFO o.a.j.s.FileServer: Default base='C:\Users\mrcer\OneDrive\Desktop\8vo semestre\Arquitectura de Sistemas\library'
+2026-12-03 14:09:54,590 INFO o.a.j.s.FileServer: Set new base='C:\Users\mrcer\OneDrive\Desktop\8vo semestre\Arquitectura de Sistemas\library\docs\bench'
+2026-12-03 14:09:54,785 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-12-03 14:09:54,819 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-12-03 14:09:54,823 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-12-03 14:09:54,823 INFO o.a.j.s.SaveService: Loading file: C:\Users\mrcer\OneDrive\Desktop\8vo semestre\Arquitectura de Sistemas\library\docs\bench\library.jmx
+2026-12-03 14:09:54,868 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-03 14:09:54,868 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-03 14:09:54,868 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-03 14:09:54,868 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-03 14:09:54,868 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-12-03 14:09:54,868 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-12-03 14:09:54,902 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-12-03 14:09:54,907 INFO o.a.j.r.d.ReportGenerator: ReportGenerator will use for Parsing the separator: ','
+2026-12-03 14:09:54,907 INFO o.a.j.r.d.ReportGenerator: Will generate report at end of test from  results file: C:\Users\mrcer\AppData\Local\Temp\library-stage4-base-4ca9d02a\c100-run6-attempt1.jtl
+2026-12-03 14:09:54,907 INFO o.a.j.r.d.ReportGenerator: Reading report generator properties from: C:\JMeter\bin\reportgenerator.properties
+2026-12-03 14:09:54,907 INFO o.a.j.r.d.ReportGenerator: Merging with JMeter properties
+2026-12-03 14:09:54,911 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.temp_dir' not found, using default value 'temp' instead.
+2026-12-03 14:09:54,911 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.apdex_per_transaction' not found, using default value 'null' instead.
+2026-12-03 14:09:54,911 INFO o.a.j.r.c.ReportGeneratorConfiguration: apdex_per_transaction is empty, not APDEX per transaction customization
+2026-12-03 14:09:54,911 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.sample_filter' not found, using default value 'null' instead.
+2026-12-03 14:09:54,911 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.report_title' not found, using default value 'null' instead.
+2026-12-03 14:09:54,911 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.start_date' not found, using default value 'null' instead.
+2026-12-03 14:09:54,911 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.end_date' not found, using default value 'null' instead.
+2026-12-03 14:09:54,911 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.date_format' not found, using default value 'null' instead.
+2026-12-03 14:09:54,911 INFO o.a.j.r.c.ReportGeneratorConfiguration: Will use date range start date: null, end date: null
+2026-12-03 14:09:54,911 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.totalTPS.exclude_controllers' not found, using default value 'false' instead.
+2026-12-03 14:09:54,918 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.activeThreadsOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-03 14:09:54,918 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.timeVsThreads.exclude_controllers' not found, using default value 'false' instead.
+2026-12-03 14:09:54,918 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimeDistribution.exclude_controllers' not found, using default value 'false' instead.
+2026-12-03 14:09:54,918 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.transactionsPerSecond.exclude_controllers' not found, using default value 'false' instead.
+2026-12-03 14:09:54,918 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentiles.exclude_controllers' not found, using default value 'false' instead.
+2026-12-03 14:09:54,918 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentilesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-03 14:09:54,918 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-03 14:09:54,919 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.connectTimeOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-03 14:09:54,919 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.latenciesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-03 14:09:54,919 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.filters_only_sample_series' not found, using default value 'true' instead.
+2026-12-03 14:09:54,919 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.series_filter' not found, using default value '' instead.
+2026-12-03 14:09:54,919 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.show_controllers_only' not found, using default value 'false' instead.
+2026-12-03 14:09:54,919 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.filters_only_sample_series' not found, using default value 'true' instead.
+2026-12-03 14:09:54,919 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.series_filter' not found, using default value '' instead.
+2026-12-03 14:09:54,919 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.show_controllers_only' not found, using default value 'false' instead.
+2026-12-03 14:09:54,927 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-12-03 14:09:54,927 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-12-03 14:09:54,927 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-12-03 14:09:54,927 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-12-03 14:09:54,927 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-12-03 14:09:55,002 INFO o.a.j.JMeter: Running test (1796317795002)
+2026-12-03 14:09:55,019 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Thread Group
+2026-12-03 14:09:55,019 INFO o.a.j.e.StandardJMeterEngine: Starting 100 threads for group Thread Group.
+2026-12-03 14:09:55,019 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-12-03 14:09:55,019 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=100 ramp-up=0 delayedStart=false
+2026-12-03 14:09:55,075 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-12-03 14:09:55,075 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-12-03 14:09:55,121 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-77
+2026-12-03 14:09:55,121 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-63
+2026-12-03 14:09:55,122 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-62
+2026-12-03 14:09:55,123 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-78
+2026-12-03 14:09:55,123 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-69
+2026-12-03 14:09:55,123 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-15
+2026-12-03 14:09:55,123 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-27
+2026-12-03 14:09:55,124 INFO o.a.j.s.FileServer: Stored: book-ids.csv
+2026-12-03 14:09:55,124 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-26
+2026-12-03 14:09:55,122 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-25
+2026-12-03 14:09:55,124 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-24
+2026-12-03 14:09:55,125 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-14
+2026-12-03 14:09:55,125 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-29
+2026-12-03 14:09:55,126 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-3
+2026-12-03 14:09:55,125 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-28
+2026-12-03 14:09:55,126 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-21
+2026-12-03 14:09:55,126 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-12
+2026-12-03 14:09:55,127 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-30
+2026-12-03 14:09:55,127 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-70
+2026-12-03 14:09:55,127 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-5
+2026-12-03 14:09:55,127 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-32
+2026-12-03 14:09:55,127 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-2
+2026-12-03 14:09:55,128 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-37
+2026-12-03 14:09:55,131 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-13
+2026-12-03 14:09:55,132 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-40
+2026-12-03 14:09:55,133 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-87
+2026-12-03 14:09:55,133 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-96
+2026-12-03 14:09:55,133 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-86
+2026-12-03 14:09:55,134 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-98
+2026-12-03 14:09:55,135 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-75
+2026-12-03 14:09:55,134 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-97
+2026-12-03 14:09:55,136 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-84
+2026-12-03 14:09:55,136 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-73
+2026-12-03 14:09:55,136 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-74
+2026-12-03 14:09:55,137 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-72
+2026-12-03 14:09:55,137 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-20
+2026-12-03 14:09:55,137 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-10
+2026-12-03 14:09:55,137 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-16
+2026-12-03 14:09:55,136 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-85
+2026-12-03 14:09:55,138 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-11
+2026-12-03 14:09:55,139 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-88
+2026-12-03 14:09:55,138 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-7
+2026-12-03 14:09:55,139 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-18
+2026-12-03 14:09:55,139 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-23
+2026-12-03 14:09:55,140 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-19
+2026-12-03 14:09:55,140 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-22
+2026-12-03 14:09:55,139 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-6
+2026-12-03 14:09:55,140 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-8
+2026-12-03 14:09:55,141 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-1
+2026-12-03 14:09:55,141 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-17
+2026-12-03 14:09:55,141 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-36
+2026-12-03 14:09:55,141 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-38
+2026-12-03 14:09:55,141 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-35
+2026-12-03 14:09:55,142 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-4
+2026-12-03 14:09:55,142 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-31
+2026-12-03 14:09:55,143 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-94
+2026-12-03 14:09:55,143 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-9
+2026-12-03 14:09:55,142 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-34
+2026-12-03 14:09:55,143 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-41
+2026-12-03 14:09:55,144 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-44
+2026-12-03 14:09:55,144 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-45
+2026-12-03 14:09:55,144 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-39
+2026-12-03 14:09:55,144 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-51
+2026-12-03 14:09:55,144 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-43
+2026-12-03 14:09:55,145 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-46
+2026-12-03 14:09:55,145 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-47
+2026-12-03 14:09:55,145 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-42
+2026-12-03 14:09:55,146 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-90
+2026-12-03 14:09:55,146 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-49
+2026-12-03 14:09:55,146 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-48
+2026-12-03 14:09:55,147 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-91
+2026-12-03 14:09:55,147 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-50
+2026-12-03 14:09:55,147 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-54
+2026-12-03 14:09:55,147 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-52
+2026-12-03 14:09:55,148 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-53
+2026-12-03 14:09:55,148 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-100
+2026-12-03 14:09:55,149 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-55
+2026-12-03 14:09:55,149 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-56
+2026-12-03 14:09:55,149 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-59
+2026-12-03 14:09:55,150 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-64
+2026-12-03 14:09:55,150 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-65
+2026-12-03 14:09:55,150 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-67
+2026-12-03 14:09:55,150 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-66
+2026-12-03 14:09:55,150 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-57
+2026-12-03 14:09:55,151 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-68
+2026-12-03 14:09:55,151 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-58
+2026-12-03 14:09:55,152 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-71
+2026-12-03 14:09:55,152 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-33
+2026-12-03 14:09:55,153 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-95
+2026-12-03 14:09:55,154 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-92
+2026-12-03 14:09:55,154 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-93
+2026-12-03 14:09:55,155 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-99
+2026-12-03 14:09:55,159 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-81
+2026-12-03 14:09:55,159 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-82
+2026-12-03 14:09:55,159 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-61
+2026-12-03 14:09:55,159 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-76
+2026-12-03 14:09:55,160 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-60
+2026-12-03 14:09:55,160 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-89
+2026-12-03 14:09:55,160 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-79
+2026-12-03 14:09:55,161 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-83
+2026-12-03 14:09:55,161 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-80
+2026-12-03 14:09:55,193 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = LAPTOP-C6P6GTP7
+2026-12-03 14:09:55,202 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-12-03 14:09:55,206 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-12-03 14:09:55,206 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-12-03 14:09:55,206 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-12-03 14:09:55,206 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-12-03 14:10:00,037 INFO o.a.j.r.Summariser: summary +    117 in 00:00:05 =   23.2/s Avg:   629 Min:     0 Max:  4703 Err:    23 (19.66%) Active: 100 Started: 100 Finished: 0
+2026-12-03 14:10:30,115 INFO o.a.j.r.Summariser: summary +    345 in 00:00:30 =   11.5/s Avg:  8540 Min:     0 Max: 29299 Err:     0 (0.00%) Active: 100 Started: 100 Finished: 0
+2026-12-03 14:10:30,115 INFO o.a.j.r.Summariser: summary =    462 in 00:00:35 =   13.2/s Avg:  6536 Min:     0 Max: 29299 Err:    23 (4.98%)
+2026-12-03 14:10:55,133 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-79
+2026-12-03 14:10:55,133 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-79
+2026-12-03 14:10:55,156 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-38
+2026-12-03 14:10:55,156 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-38
+2026-12-03 14:10:55,274 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-47
+2026-12-03 14:10:55,274 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-47
+2026-12-03 14:10:55,664 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-22
+2026-12-03 14:10:55,664 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-22
+2026-12-03 14:10:55,689 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-73
+2026-12-03 14:10:55,689 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-73
+2026-12-03 14:10:55,785 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-49
+2026-12-03 14:10:55,785 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-49
+2026-12-03 14:10:55,879 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-12
+2026-12-03 14:10:55,879 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-12
+2026-12-03 14:10:55,882 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-17
+2026-12-03 14:10:55,882 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-17
+2026-12-03 14:10:56,122 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-64
+2026-12-03 14:10:56,122 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-64
+2026-12-03 14:10:56,145 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-86
+2026-12-03 14:10:56,145 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-86
+2026-12-03 14:10:56,163 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-70
+2026-12-03 14:10:56,163 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-70
+2026-12-03 14:10:56,280 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-15
+2026-12-03 14:10:56,280 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-15
+2026-12-03 14:10:56,342 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-58
+2026-12-03 14:10:56,345 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-58
+2026-12-03 14:10:56,477 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-31
+2026-12-03 14:10:56,477 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-31
+2026-12-03 14:10:56,503 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-20
+2026-12-03 14:10:56,503 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-20
+2026-12-03 14:10:56,524 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-60
+2026-12-03 14:10:56,525 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-60
+2026-12-03 14:10:56,541 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-52
+2026-12-03 14:10:56,541 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-52
+2026-12-03 14:10:56,822 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-18
+2026-12-03 14:10:56,824 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-18
+2026-12-03 14:10:56,873 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-65
+2026-12-03 14:10:56,873 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-65
+2026-12-03 14:10:56,972 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-72
+2026-12-03 14:10:56,972 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-72
+2026-12-03 14:10:57,006 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-14
+2026-12-03 14:10:57,006 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-14
+2026-12-03 14:10:57,043 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-7
+2026-12-03 14:10:57,043 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-7
+2026-12-03 14:10:57,405 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-9
+2026-12-03 14:10:57,405 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-9
+2026-12-03 14:10:57,434 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-5
+2026-12-03 14:10:57,434 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-5
+2026-12-03 14:10:57,589 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-39
+2026-12-03 14:10:57,589 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-39
+2026-12-03 14:10:57,606 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-36
+2026-12-03 14:10:57,606 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-36
+2026-12-03 14:10:57,755 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-91
+2026-12-03 14:10:57,755 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-91
+2026-12-03 14:10:57,945 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-33
+2026-12-03 14:10:57,945 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-33
+2026-12-03 14:10:58,001 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-57
+2026-12-03 14:10:58,001 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-57
+2026-12-03 14:10:58,019 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-67
+2026-12-03 14:10:58,019 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-67
+2026-12-03 14:10:58,117 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-43
+2026-12-03 14:10:58,117 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-43
+2026-12-03 14:10:58,222 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-50
+2026-12-03 14:10:58,222 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-50
+2026-12-03 14:10:58,365 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-75
+2026-12-03 14:10:58,365 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-75
+2026-12-03 14:10:58,373 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-26
+2026-12-03 14:10:58,373 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-26
+2026-12-03 14:10:58,456 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-62
+2026-12-03 14:10:58,456 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-62
+2026-12-03 14:10:58,856 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-74
+2026-12-03 14:10:58,856 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-74
+2026-12-03 14:10:58,971 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-81
+2026-12-03 14:10:58,972 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-81
+2026-12-03 14:10:59,089 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-56
+2026-12-03 14:10:59,089 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-56
+2026-12-03 14:10:59,156 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-45
+2026-12-03 14:10:59,156 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-45
+2026-12-03 14:10:59,188 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-35
+2026-12-03 14:10:59,188 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-35
+2026-12-03 14:10:59,241 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-2
+2026-12-03 14:10:59,241 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-2
+2026-12-03 14:10:59,256 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-83
+2026-12-03 14:10:59,256 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-83
+2026-12-03 14:10:59,346 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-41
+2026-12-03 14:10:59,346 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-41
+2026-12-03 14:10:59,358 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-82
+2026-12-03 14:10:59,358 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-82
+2026-12-03 14:10:59,475 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-48
+2026-12-03 14:10:59,475 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-48
+2026-12-03 14:10:59,522 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-99
+2026-12-03 14:10:59,522 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-99
+2026-12-03 14:10:59,522 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-100
+2026-12-03 14:10:59,522 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-100
+2026-12-03 14:10:59,545 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-44
+2026-12-03 14:10:59,545 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-44
+2026-12-03 14:10:59,546 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-96
+2026-12-03 14:10:59,546 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-96
+2026-12-03 14:10:59,599 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-68
+2026-12-03 14:10:59,599 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-68
+2026-12-03 14:10:59,619 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-19
+2026-12-03 14:10:59,619 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-19
+2026-12-03 14:10:59,621 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-95
+2026-12-03 14:10:59,621 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-95
+2026-12-03 14:10:59,656 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-94
+2026-12-03 14:10:59,656 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-94
+2026-12-03 14:10:59,701 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-88
+2026-12-03 14:10:59,701 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-88
+2026-12-03 14:10:59,719 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-4
+2026-12-03 14:10:59,719 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-4
+2026-12-03 14:10:59,734 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-69
+2026-12-03 14:10:59,734 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-69
+2026-12-03 14:10:59,781 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-71
+2026-12-03 14:10:59,781 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-71
+2026-12-03 14:10:59,806 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-3
+2026-12-03 14:10:59,806 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-3
+2026-12-03 14:10:59,823 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-28
+2026-12-03 14:10:59,823 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-28
+2026-12-03 14:10:59,872 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-29
+2026-12-03 14:10:59,872 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-29
+2026-12-03 14:10:59,923 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-61
+2026-12-03 14:10:59,923 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-61
+2026-12-03 14:10:59,985 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-63
+2026-12-03 14:10:59,985 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-63
+2026-12-03 14:10:59,994 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-11
+2026-12-03 14:10:59,994 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-11
+2026-12-03 14:11:00,008 INFO o.a.j.r.Summariser: summary +    323 in 00:00:30 =   10.8/s Avg:  8249 Min:     0 Max: 29765 Err:     0 (0.00%) Active: 37 Started: 100 Finished: 63
+2026-12-03 14:11:00,008 INFO o.a.j.r.Summariser: summary =    785 in 00:01:05 =   12.1/s Avg:  7241 Min:     0 Max: 29765 Err:    23 (2.93%)
+2026-12-03 14:11:00,008 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-85
+2026-12-03 14:11:00,008 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-85
+2026-12-03 14:11:00,018 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-92
+2026-12-03 14:11:00,018 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-92
+2026-12-03 14:11:00,028 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-24
+2026-12-03 14:11:00,028 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-24
+2026-12-03 14:11:00,028 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-1
+2026-12-03 14:11:00,028 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-1
+2026-12-03 14:11:00,036 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-90
+2026-12-03 14:11:00,036 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-90
+2026-12-03 14:11:00,044 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-37
+2026-12-03 14:11:00,044 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-37
+2026-12-03 14:11:00,161 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-97
+2026-12-03 14:11:00,161 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-97
+2026-12-03 14:11:00,189 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-80
+2026-12-03 14:11:00,189 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-80
+2026-12-03 14:11:00,233 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-13
+2026-12-03 14:11:00,233 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-13
+2026-12-03 14:11:00,233 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-32
+2026-12-03 14:11:00,233 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-32
+2026-12-03 14:11:00,265 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-77
+2026-12-03 14:11:00,265 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-77
+2026-12-03 14:11:00,284 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-23
+2026-12-03 14:11:00,303 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-23
+2026-12-03 14:11:00,357 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-78
+2026-12-03 14:11:00,357 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-78
+2026-12-03 14:11:00,372 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-89
+2026-12-03 14:11:00,372 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-89
+2026-12-03 14:11:00,421 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-93
+2026-12-03 14:11:00,421 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-93
+2026-12-03 14:11:00,447 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-76
+2026-12-03 14:11:00,447 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-76
+2026-12-03 14:11:00,540 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-51
+2026-12-03 14:11:00,542 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-51
+2026-12-03 14:11:00,585 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-6
+2026-12-03 14:11:00,585 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-6
+2026-12-03 14:11:00,590 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-87
+2026-12-03 14:11:00,590 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-87
+2026-12-03 14:11:00,772 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-54
+2026-12-03 14:11:00,772 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-54
+2026-12-03 14:11:00,785 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-21
+2026-12-03 14:11:00,785 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-21
+2026-12-03 14:11:00,801 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-16
+2026-12-03 14:11:00,801 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-16
+2026-12-03 14:11:00,832 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-40
+2026-12-03 14:11:00,832 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-40
+2026-12-03 14:11:00,931 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-30
+2026-12-03 14:11:00,931 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-30
+2026-12-03 14:11:00,931 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-34
+2026-12-03 14:11:00,931 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-34
+2026-12-03 14:11:00,931 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-8
+2026-12-03 14:11:00,933 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-8
+2026-12-03 14:11:00,941 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-66
+2026-12-03 14:11:00,941 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-66
+2026-12-03 14:11:00,965 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-46
+2026-12-03 14:11:00,965 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-46
+2026-12-03 14:11:00,973 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-55
+2026-12-03 14:11:00,973 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-55
+2026-12-03 14:11:00,981 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-10
+2026-12-03 14:11:00,981 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-10
+2026-12-03 14:11:01,039 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-27
+2026-12-03 14:11:01,039 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-27
+2026-12-03 14:11:01,056 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-98
+2026-12-03 14:11:01,056 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-98
+2026-12-03 14:11:01,096 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-25
+2026-12-03 14:11:01,096 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-25
+2026-12-03 14:11:01,161 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-84
+2026-12-03 14:11:01,161 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-84
+2026-12-03 14:11:01,183 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-42
+2026-12-03 14:11:01,183 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-42
+2026-12-03 14:11:01,187 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-59
+2026-12-03 14:11:01,187 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-59
+2026-12-03 14:11:01,189 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Thread Group 1-53
+2026-12-03 14:11:01,189 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-53
+2026-12-03 14:11:01,189 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-12-03 14:11:01,189 INFO o.a.j.s.FileServer: Close: book-ids.csv
+2026-12-03 14:11:01,189 INFO o.a.j.r.Summariser: summary +     36 in 00:00:01 =   30.5/s Avg: 18929 Min:  5583 Max: 27067 Err:     0 (0.00%) Active: 0 Started: 100 Finished: 100
+2026-12-03 14:11:01,189 INFO o.a.j.r.Summariser: summary =    821 in 00:01:06 =   12.4/s Avg:  7753 Min:     0 Max: 29765 Err:    23 (2.80%)
+2026-12-03 14:11:01,199 INFO o.a.j.JMeter: Generating Dashboard
+2026-12-03 14:11:01,199 INFO o.a.j.r.d.ReportGenerator: Flushing result collector before report Generation
+2026-12-03 14:11:01,210 INFO o.a.j.r.p.NormalizerSampleConsumer: Using format, 'ms', to parse timeStamp field
+2026-12-03 14:11:09,397 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): beginDate produced 0 samples
+2026-12-03 14:11:09,397 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): endDate produced 0 samples
+2026-12-03 14:11:09,397 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ApdexSummaryConsumer#stopProducing(): apdexSummary produced 0 samples
+2026-12-03 14:11:09,397 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.RequestsSummaryConsumer#stopProducing(): requestsSummary produced 0 samples
+2026-12-03 14:11:09,407 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.StatisticsSummaryConsumer#stopProducing(): statisticsSummary produced 0 samples
+2026-12-03 14:11:09,407 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.Top5ErrorsBySamplerConsumer#stopProducing(): top5ErrorsBySampler produced 0 samples
+2026-12-03 14:11:09,407 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ErrorsSummaryConsumer#stopProducing(): errorsSummary produced 0 samples
+2026-12-03 14:11:09,407 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.HitsPerSecondGraphConsumer#stopProducing(): hitsPerSecond produced 0 samples
+2026-12-03 14:11:09,440 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyVSRequestGraphConsumer#stopProducing(): latencyVsRequest produced 0 samples
+2026-12-03 14:11:09,440 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.SyntheticResponseTimeDistributionGraphConsumer#stopProducing(): syntheticResponseTimeDistribution produced 0 samples
+2026-12-03 14:11:09,440 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.BytesThroughputGraphConsumer#stopProducing(): bytesThroughputOverTime produced 0 samples
+2026-12-03 14:11:09,440 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.CodesPerSecondGraphConsumer#stopProducing(): codesPerSecond produced 0 samples
+2026-12-03 14:11:09,451 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeVSRequestGraphConsumer#stopProducing(): responseTimeVsRequest produced 0 samples
+2026-12-03 14:11:09,451 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): startIntervalControlerFilter produced 5747 samples
+2026-12-03 14:11:09,451 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TotalTPSGraphConsumer#stopProducing(): totalTPS produced 0 samples
+2026-12-03 14:11:09,451 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ActiveThreadsGraphConsumer#stopProducing(): activeThreadsOverTime produced 0 samples
+2026-12-03 14:11:09,451 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TimeVSThreadGraphConsumer#stopProducing(): timeVsThreads produced 0 samples
+2026-12-03 14:11:09,451 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeDistributionGraphConsumer#stopProducing(): responseTimeDistribution produced 0 samples
+2026-12-03 14:11:09,451 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TransactionsPerSecondGraphConsumer#stopProducing(): transactionsPerSecond produced 0 samples
+2026-12-03 14:11:09,451 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesGraphConsumer#stopProducing(): responseTimePercentiles produced 0 samples
+2026-12-03 14:11:09,457 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesOverTimeGraphConsumer#stopProducing(): responseTimePercentilesOverTime produced 0 samples
+2026-12-03 14:11:09,458 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeOverTimeGraphConsumer#stopProducing(): responseTimesOverTime produced 0 samples
+2026-12-03 14:11:09,458 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ConnectTimeOverTimeGraphConsumer#stopProducing(): connectTimeOverTime produced 0 samples
+2026-12-03 14:11:09,458 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyOverTimeGraphConsumer#stopProducing(): latenciesOverTime produced 0 samples
+2026-12-03 14:11:09,458 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): nameFilter produced 12315 samples
+2026-12-03 14:11:09,458 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): dateRangeFilter produced 2463 samples
+2026-12-03 14:11:09,458 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.NormalizerSampleConsumer#stopProducing(): normalizer produced 821 samples
+2026-12-03 14:11:09,458 INFO o.a.j.r.p.CsvFileSampleSource: produce(): 821 samples produced in 8s 222 ms on channel 0
+2026-12-03 14:11:09,460 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'json' of className:'org.apache.jmeter.report.dashboard.JsonExporter'
+2026-12-03 14:11:09,526 INFO o.a.j.r.d.JsonExporter: Found data for consumer statisticsSummary in context
+2026-12-03 14:11:09,526 INFO o.a.j.r.d.JsonExporter: Creating statistics for overall
+2026-12-03 14:11:09,526 INFO o.a.j.r.d.JsonExporter: Creating statistics for other transactions
+2026-12-03 14:11:09,526 INFO o.a.j.r.d.JsonExporter: Checking output folder
+2026-12-03 14:11:09,550 INFO o.a.j.r.d.JsonExporter: Writing statistics JSON to C:\Users\mrcer\AppData\Local\Temp\library-stage4-base-4ca9d02a\c100-run6-attempt1-report\statistics.json
+2026-12-03 14:11:09,596 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'html' of className:'org.apache.jmeter.report.dashboard.HtmlTemplateExporter'
+2026-12-03 14:11:09,600 INFO o.a.j.r.d.HtmlTemplateExporter: Will generate dashboard in folder: C:\Users\mrcer\AppData\Local\Temp\library-stage4-base-4ca9d02a\c100-run6-attempt1-report
+2026-12-03 14:11:09,713 INFO o.a.j.r.d.HtmlTemplateExporter: Report will be generated in: C:\Users\mrcer\AppData\Local\Temp\library-stage4-base-4ca9d02a\c100-run6-attempt1-report, creating folder structure
+2026-12-03 14:11:09,713 INFO o.a.j.r.d.TemplateVisitor: Copying folder from 'C:\JMeter\bin\report-template' to 'C:\Users\mrcer\AppData\Local\Temp\library-stage4-base-4ca9d02a\c100-run6-attempt1-report', got message: C:\Users\mrcer\AppData\Local\Temp\library-stage4-base-4ca9d02a\c100-run6-attempt1-report, found non empty folder with following content [C:\Users\mrcer\AppData\Local\Temp\library-stage4-base-4ca9d02a\c100-run6-attempt1-report\statistics.json], will be ignored
+2026-12-03 14:11:10,041 INFO o.a.j.JMeter: Dashboard generated

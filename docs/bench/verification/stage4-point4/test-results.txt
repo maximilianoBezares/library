@@ -1,0 +1,7 @@
+cl.ucn.disc.arqsist.library.AccruedFeeTest: tests=1 failures=0 errors=0 skipped=0
+cl.ucn.disc.arqsist.library.BookPaginationTest: tests=1 failures=0 errors=0 skipped=0
+cl.ucn.disc.arqsist.library.DatabaseSeedTest: tests=1 failures=0 errors=0 skipped=0
+cl.ucn.disc.arqsist.library.DueDateDuplicationTest: tests=1 failures=0 errors=0 skipped=0
+cl.ucn.disc.arqsist.library.MemberGrpcTest: tests=1 failures=0 errors=0 skipped=0
+cl.ucn.disc.arqsist.library.MemberSearchTest: tests=1 failures=0 errors=0 skipped=0
+cl.ucn.disc.arqsist.library.TransactionBugTest: tests=1 failures=0 errors=0 skipped=0

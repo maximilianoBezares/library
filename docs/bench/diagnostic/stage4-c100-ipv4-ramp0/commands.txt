@@ -1,0 +1,2 @@
+﻿DB_URL=jdbc:sqlite:database-bench.db C:\Users\mrcer\OneDrive\Desktop\8vo semestre\Arquitectura de Sistemas\library\build\install\library\bin\library.bat
+C:\Windows\system32\cmd.exe /d /c C:\JMeter\bin\jmeter.bat -n -t docs/bench/library.jmx -Jthreads=100 -Jramp=0 -Jduration=10 -Jhost=127.0.0.1 -l docs/bench/diagnostic/stage4-c100-ipv4-ramp0/diagnostic-c100.jtl -j docs/bench/diagnostic/stage4-c100-ipv4-ramp0/diagnostic-c100.jmeter.log -e -o docs/bench/diagnostic/stage4-c100-ipv4-ramp0/diagnostic-c100-report

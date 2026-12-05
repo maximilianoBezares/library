@@ -1,0 +1,6 @@
+﻿warmup-jmeter all=800 errors=16 books=200 bookErrors=16 16 Non HTTP response code: org.apache.http.conn.HttpHostConnectException
+jmeter-c100-attempt1 all=800 errors=0 books=200 bookErrors=0 
+jmeter-c100-attempt2 all=1104 errors=0 books=277 bookErrors=0 
+jmeter-c100-attempt3 all=1117 errors=28 books=280 bookErrors=28 28 Non HTTP response code: org.apache.http.conn.HttpHostConnectException
+jmeter-c100-attempt4 all=1087 errors=38 books=273 bookErrors=38 38 Non HTTP response code: org.apache.http.conn.HttpHostConnectException
+jmeter-c100-attempt5 all=1100 errors=0 books=276 bookErrors=0 

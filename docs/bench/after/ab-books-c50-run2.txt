@@ -1,0 +1,59 @@
+This is ApacheBench, Version 2.3 <$Revision$>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking localhost (be patient)
+ab.exe : Completed 200 requests
+En l?nea: 34 Car?cter: 3
++   & $ab -n 2000 -c $c $url 2>&1 | Out-File -FilePath $out -Encoding a ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Completed 200 requests:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Completed 400 requests
+Completed 600 requests
+Completed 800 requests
+Completed 1000 requests
+Completed 1200 requests
+Completed 1400 requests
+Completed 1600 requests
+Completed 1800 requests
+Completed 2000 requests
+Finished 2000 requests
+
+
+Server Software:        
+Server Hostname:        localhost
+Server Port:            7070
+
+Document Path:          /books
+Document Length:        2177 bytes
+
+Concurrency Level:      50
+Time taken for tests:   1.440 seconds
+Complete requests:      2000
+Failed requests:        0
+Total transferred:      4574000 bytes
+HTML transferred:       4354000 bytes
+Requests per second:    1388.86 [#/sec] (mean)
+Time per request:       36.001 [ms] (mean)
+Time per request:       0.720 [ms] (mean, across all concurrent requests)
+Transfer rate:          3101.89 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.9      0      12
+Processing:     0   35  12.6     35      84
+Waiting:        0   25  11.6     24      79
+Total:          0   36  12.7     35      85
+
+Percentage of the requests served within a certain time (ms)
+  50%     35
+  66%     38
+  75%     41
+  80%     43
+  90%     50
+  95%     59
+  98%     74
+  99%     78
+ 100%     85 (longest request)

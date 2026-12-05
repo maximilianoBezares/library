@@ -50,6 +50,15 @@ protobuf {
 
 application {
     mainClass = 'cl.ucn.disc.arqsist.library.App'
+    applicationDefaultJvmArgs = ['-Xms512m', '-Xmx512m']
+}
+
+tasks.named('startScripts') {
+    doLast {
+        // Keep the Windows command below cmd.exe's limit even in long project paths.
+        def classpath = java.util.regex.Matcher.quoteReplacement('set CLASSPATH=%APP_HOME%\\lib\\*')
+        windowsScript.text = windowsScript.text.replaceFirst(/(?m)^set CLASSPATH=[^\r\n]*/, classpath)
+    }
 }
 
 tasks.register('runClient', JavaExec) {
@@ -57,6 +66,13 @@ tasks.register('runClient', JavaExec) {
     description = 'Run the member gRPC client.'
     classpath = sourceSets.main.runtimeClasspath
     mainClass = 'cl.ucn.disc.arqsist.library.MemberClientApp'
+}
+
+tasks.register('seedBench', JavaExec) {
+    group = 'benchmark'
+    description = 'Create database-bench.db and docs/bench/book-ids.csv.'
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'cl.ucn.disc.arqsist.library.bench.BenchmarkSeed'
 }
 
 test {

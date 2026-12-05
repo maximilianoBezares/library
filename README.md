@@ -103,7 +103,7 @@ and members.
 
 | Method | Path                         | Description                                     |
 |--------|------------------------------|-------------------------------------------------|
-| GET    | `/books`                     | List all books                                  |
+| GET    | `/books?page=1&size=20`       | Paginated books; `page` defaults to 1, `size` to 20 (maximum 100) |
 | POST   | `/books`                     | Add a book `{title, author, isbn, totalCopies}` |
 | GET    | `/books/{id}`                | Get one book                                    |
 | GET    | `/members`                   | List all members                                |
@@ -115,6 +115,12 @@ and members.
 | GET    | `/reservations`              | List all reservations                           |
 | POST   | `/reservations`              | Reserve `?memberId=&bookId=`                    |
 | POST   | `/reservations/{id}/fulfill` | Fulfill a reservation                           |
+
+## Performance
+
+`GET /books` paginates the catalog in SQLite, ordered by ascending book ID. The `page` parameter starts at 1 and
+defaults to 1; `size` defaults to 20 and cannot exceed 100. The response contains `items`, `page`, `size`, and the
+total number of books. The browser displays the first 100 books and the total catalog count.
 
 ### Notes & examples
 

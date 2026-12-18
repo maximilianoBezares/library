@@ -234,6 +234,69 @@ for the base image alone (`eclipse-temurin:21-jre-jammy`).
 The application runs as `library` (UID 999). After a Java comment change,
 Docker reused the dependency layer and Gradle rebuilt the distribution offline.
 
+### Stage 5 acceptance tests (section 3.6)
+
+**11 of 12 cases passed** on branch `stage5` at `6ab306c`.
+The test used the isolated project `library-check-75ffbbc3ebae49bb`.
+
+To repeat the tests, open a new PowerShell session in the project root.
+Use the same session for all commands below.
+
+```powershell
+$env:COMPOSE_PROJECT_NAME = 'library-check-' + [guid]::NewGuid().ToString('N')
+$env:COMPOSE_PROFILES = $null
+docker compose config
+docker ps -a --filter "name=$env:COMPOSE_PROJECT_NAME"
+docker volume ls --filter "name=$env:COMPOSE_PROJECT_NAME"
+docker network ls --filter "name=$env:COMPOSE_PROJECT_NAME"
+```
+
+Check that the new project has no existing containers, volumes or networks.
+Run `docker compose down -v` only in this isolated test project.
+
+| Case | Command or action | Observed result |
+| --- | --- | --- |
+| 1 | Run `docker compose down -v`, then `docker compose up -d --build`. Check `docker compose ps`. | `library:stage5 Built`, `library (healthy)`. |
+| 2 | Open http://localhost:7070 in Brave. Check Books and Members. | The page showed Clean Code, Design Patterns, Ada Lovelace, Grace Hopper and Alan Turing. |
+| 3 | `curl.exe http://localhost:7070/members` | The JSON list contained member IDs 1, 2 and 3. |
+| 4 | `docker compose run --rm member-client` | Three lines, one per member. Exit code 0. |
+| 5 | `docker compose run --rm member-client 9999` | `member not found: Member not found: 9999`. Exit code 1, as expected. |
+| 6 | In Members, add Prueba Stage Cinco with `stage5-75ff@example.com`. Run `docker compose down`, then `docker compose up -d --wait`. Repeat case 3. | The form showed the new member. The JSON list still contained member 4 after restart. |
+| 7 | Run `docker compose down -v`, then `docker compose up -d --wait`. Check `/members`, `/books`, `/loans` and `/reservations`. | Only the initial records remained. Counts were three members, three books, three loans and one reservation. |
+| 8 | `docker compose exec library id` | `uid=999(library) gid=999(library)` |
+| 9 | Run `docker compose stop library`, then `docker compose logs library`. | Shutdown took 1.135 seconds. The logs showed `stopping the web server` and `stopping the gRPC server`. |
+| 10 | Change one comment in `App.java`. Run `docker compose build`. Restore the comment and build again. | The dependency layer showed `#13 CACHED`. After Docker copied `src`, Gradle reported `BUILD SUCCESSFUL in 9s`. |
+| 11 | Run `docker compose up -d --wait` without a profile. Check `docker compose ps -a --services`. | Only `library` started. |
+| 12 | `docker image ls library:stage5` | **Failed.** Image `bf3a518d2363` showed 490 MB. The required size is below 400 MB. |
+
+Docker Desktop used the [containerd image store](https://docs.docker.com/engine/storage/containerd/#disk-space-usage).
+The image tree showed 490 MB of disk usage and 141 MB of content.
+The unpacked layers totaled 349,310,976 bytes. Image inspection reported 140,910,143 bytes of content.
+Case 12 uses the size from `docker image ls`.
+
+After the tests, `docker compose down` removed the container and network.
+The final `docker compose down -v` removed the isolated test volume.
+
+### Stage 5 review (section 4)
+
+All eight deliverables were present. The review covered the Dockerfile, exclusions, Compose configuration, README and prompt log.
+`docker compose config` passed. Cases 1, 4 and 11 verified startup and the client.
+PlantUML rendered all three diagrams in memory with exit code 0.
+The review checked titles, legends, descriptions, relationships and protocols.
+A2 maps all five containers. A3 shows 12 internal components.
+
+`./gradlew build` reported `BUILD SUCCESSFUL` with all tasks up to date.
+The XML reports showed seven tests with no failures, errors or skipped tests.
+With the default settings, `./gradlew run` used `database.db` and `127.0.0.1:50051`.
+`GET /members` returned HTTP 200 on port 7070. `./gradlew runClient --args=1` succeeded.
+
+The working tree was clean before prompt 8.
+The image check found neither `database.db` nor `build/` in `/app` or `/data` before startup.
+A Git search found no common credential patterns. This check cannot exclude all secrets.
+Git tracked `database.db` at `d7dcc71`. Commit `0b17c9c` removed it from the index on `stage5` and added an ignore rule.
+The local SHA-256 stayed the same. The change preserved `main` and the previous history.
+`git ls-files -- database.db build/` returned no paths after the correction.
+
 ## Build & tests
 
 ```bash

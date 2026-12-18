@@ -181,6 +181,20 @@ Start the app with `./gradlew run`. Then run the client in a second terminal:
 ./gradlew runClient --args="1 2"
 ```
 
+## Docker image (Stage 5)
+
+```bash
+docker build -t library:stage5 .
+docker image ls library:stage5
+docker run --rm library:stage5 id
+```
+
+Docker Desktop 28.5.1 (Linux containers) reported **490 MB** for `library:stage5`.
+This exceeds the 400 MB limit in case 12. The same command reported 404 MB
+for the base image alone (`eclipse-temurin:21-jre-jammy`).
+The application runs as `library` (UID 999). After a Java comment change,
+Docker reused the dependency layer and Gradle rebuilt the distribution offline.
+
 ## Build & tests
 
 ```bash

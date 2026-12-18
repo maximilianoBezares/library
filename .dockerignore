@@ -1,0 +1,12 @@
+build/
+.gradle/
+.git/
+.idea/
+docs/
+database.db
+*.db
+*.db-*
+*.log
+Dockerfile
+docker-compose.yaml
+.dockerignore

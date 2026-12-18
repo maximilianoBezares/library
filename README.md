@@ -181,7 +181,46 @@ Start the app with `./gradlew run`. Then run the client in a second terminal:
 ./gradlew runClient --args="1 2"
 ```
 
-## Docker image (Stage 5)
+## Docker
+
+### Start and check the application
+
+Run these commands from the project root with Docker Compose v2.
+
+| Task | Command | Result from the test |
+| --- | --- | --- |
+| Build the image and start the server. | `docker compose up -d --build` | Compose started only `library`. |
+| Check the server status. | `docker compose ps` | The status changed to `healthy`. |
+| Read the server logs. | `docker compose logs library` | `Javalin started in 149ms` |
+| Run the gRPC client in a separate container. | `docker compose run --rm member-client` | The client listed three members and returned exit code 0. |
+
+Wait for the `healthy` status. Open [Project Library](http://localhost:7070) in a browser.
+
+### Stop the application and manage the data
+
+SQLite stores the database in `/data/database.db` on the `library-data` volume.
+Use `docker compose down` to stop the application and keep the volume.
+
+**Warning:** `docker compose down -v` deletes the volume and all its data.
+Use this command only to reset the database.
+The application creates a new database with the initial records at the next start.
+
+### Configuration
+
+| Environment variable | Purpose | Default without Docker | Value with Compose |
+| --- | --- | --- | --- |
+| `DB_PATH` | SQLite file path | `database.db` | `/data/database.db` |
+| `GRPC_BIND_HOST` | Server listening address | `127.0.0.1` | `0.0.0.0` |
+| `GRPC_TARGET_HOST` | Server name or address for the client | `127.0.0.1` | `library` |
+
+### Security limits
+
+The gRPC server has no TLS and no authentication.
+Compose publishes the gRPC port only on the host loopback address (`127.0.0.1:50051`).
+The client uses `library:50051` on the Compose network.
+Compose publishes HTTP port 7070 on all host interfaces.
+
+### Image size and build cache
 
 ```bash
 docker build -t library:stage5 .
